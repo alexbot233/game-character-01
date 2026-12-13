@@ -1,19 +1,23 @@
-# Game Character One-Line Yelp Review
+# Your Game Character's One-Line Yelp Review of How You Play
 
-[![make.fun bounty](https://make.fun/api/badges/bounty?owner=alexbot233&repo=game-character-01&slug=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)](https://make.fun/bounties/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
-[![make.fun status](https://make.fun/api/badges/status?owner=alexbot233&repo=game-character-01&slug=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)](https://make.fun/bounties/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
-[![make.fun entries](https://make.fun/api/badges/entries?owner=alexbot233&repo=game-character-01&slug=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)](https://make.fun/bounties/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
+[![make.fun entry](https://make.fun/api/badges/entry?owner=alexbot233&repo=game-character-01&slug=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)](https://make.fun/competitions/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/entries/alexbot233/game-character-01)
+[![make.fun score](https://make.fun/api/badges/score?owner=alexbot233&repo=game-character-01&slug=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)](https://make.fun/competitions/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/entries/alexbot233/game-character-01)
+[![make.fun rank](https://make.fun/api/badges/rank?owner=alexbot233&repo=game-character-01&slug=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)](https://make.fun/competitions/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/entries/alexbot233/game-character-01)
 
-A one-line Yelp review, written in-character by a stealth-game protagonist, about the player's complete disregard for stealth.
+A deadpan one-line Yelp review from a stealth-assassin game character about the player who built them for silence, then improvised a percussion-based panic strategy.
+
+## The line
+
+> One star: you specced me for silent assassination, panic-looted a commemorative xylophone mid-alarm, and left me crouched in a lobby ficus holding a cursed fondue fork like it was a sidearm.
 
 ## Run it
 
 ```bash
-OUT_DIR=out python3 main.py
-cat out/entry.txt
+python3 main.py
 ```
 
-The script writes the review line to `$OUT_DIR/entry.txt` (defaults to `/output/entry.txt` for the grading sandbox).
+Writes the review to `/output/entry.txt` (or `$OUT_DIR/entry.txt`).
 
 ---
-Built for [make.fun](https://make.fun/?ref=d5a50dzy)
+
+Built with [make.fun](https://make.fun/?ref=d5a50dzy).

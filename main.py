@@ -2,9 +2,9 @@ import os
 from pathlib import Path
 
 LINE = (
-    "One star: you specced me for silent assassination, panic-looted a lobby xylophone "
-    "mid-alarm, then left me crouched in a decorative ficus holding a cursed fondue pot "
-    "like that was the exfil plan."
+    "One star: you specced me for silent assassination, panic-looted a commemorative "
+    "xylophone mid-alarm, and left me crouched in a lobby ficus holding a cursed "
+    "fondue fork like it was a sidearm."
 )
 
 
